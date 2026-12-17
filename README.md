@@ -46,12 +46,12 @@ You are asked to:
   - Explain and code a heuristic model that can work on the cars dataset. It should be done inside the HeuristicModel class.
 
 ## Deliverables
-You will present your results during an oral presentation organized the on Tuesday $13^{th}$ (from 1.30 pm) of February. Exact time will be communicated later. Along the presentation, we are waiting for:
+You will present your results during an oral presentation. Exact time will be communicated later. Along the presentation, we are waiting for:
 
 -  A report summarizing you results as well as your thought process or even non-working models if you consider it to be interesting.
 -  Your solution of the first assignement should be clearly written in this report. For clarity, you should clearly state variables, constraints and objective of the MIP.
 -  A well organized git repository with all the Python code of the presented results. A GitHub fork of the repository is preferred. Add some documentation directly in the code or in the report for better understanding. The code must be easily run for testing purposes.
-- In particular the repository should contain your solutions in the class TwoClustersMIP and HeuristicModel in the models.py file.  If you use additional libraries, add them inside the config/env.yml file. The command 'python evaluation.py' will be used to check your models, be sure that it works and that your code complies with it. The dataset used will be a new one, with the same standards as 'dataset\_4'.
+- In particular the repository should contain your solutions in the class TwoClustersMIP and HeuristicModel in the models.py file.  If you use additional libraries, add them inside the config/env.yml file. The command 'python evaluation.py' can be used to check your models, that your code and model work.
 
 ## Resources
 - [Gurobi](https://www.gurobi.com/)
